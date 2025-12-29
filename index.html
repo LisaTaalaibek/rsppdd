@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Расписание занятий / Сабактардын расписаниеси</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #eef3f9;
+        padding: 20px;
+      }
+
+      h1 {
+        text-align: center;
+        color: #1f3c88;
+        margin-bottom: 10px;
+      }
+
+      h2 {
+        margin: 25px 0 10px;
+        color: #2b7de9;
+      }
+
+      .info {
+        text-align: center;
+        font-size: 14px;
+        color: #444;
+        margin-bottom: 20px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #fff;
+        margin-bottom: 30px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      th,
+      td {
+        padding: 10px;
+        border: 1px solid #ddd;
+        text-align: center;
+        font-size: 14px;
+      }
+
+      th {
+        background: #2b7de9;
+        color: #fff;
+      }
+
+      .day {
+        background: #f2f6fb;
+        font-weight: bold;
+        color: #1f3c88;
+        text-align: left;
+        padding-left: 15px;
+      }
+
+      @media (max-width: 768px) {
+        th,
+        td {
+          font-size: 12px;
+          padding: 6px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>РАСПИСАНИЕ ЗАНЯТИЙ / САБАКТАРДЫН РАСПИСАНИЕСИ</h1>
+
+    <div class="info">
+      Корпус: №1 (кроме указанных) <br />
+      Апта: Дүйшөмбү – Жума / Понедельник – Пятница <br />
+      Недели: 1–16
+    </div>
+
+    <table>
+      <tr>
+        <th>Время<br />Убакыт</th>
+        <th>Дисциплина<br />Сабак</th>
+        <th>Преподаватель<br />Мугалим</th>
+        <th>Корпус</th>
+        <th>Аудитория</th>
+      </tr>
+
+      <tr>
+        <td colspan="5" class="day">ПОНЕДЕЛЬНИК / ДҮЙШӨМБҮ</td>
+      </tr>
+      <tr>
+        <td>08:00–09:20</td>
+        <td>Базы данных (практика)</td>
+        <td>Осмонова Н.Ш.</td>
+        <td>№1</td>
+        <td>319</td>
+      </tr>
+      <tr>
+        <td>09:30–10:50</td>
+        <td>Программное обеспечение (практика)</td>
+        <td>Акматалиева Г.К.</td>
+        <td>№1</td>
+        <td>224</td>
+      </tr>
+      <tr>
+        <td>11:00–12:20</td>
+        <td>Информационная безопасность (практика)</td>
+        <td>Нурлан кызы А.</td>
+        <td>№1</td>
+        <td>112</td>
+      </tr>
+
+      <tr>
+        <td colspan="5" class="day">ВТОРНИК / ШЕЙШЕМБИ</td>
+      </tr>
+      <tr>
+        <td>08:00–09:20</td>
+        <td>Web-программирование (пр., знамен.)</td>
+        <td>Омурбек кызы А.</td>
+        <td>№1</td>
+        <td>111</td>
+      </tr>
+      <tr>
+        <td>08:00–09:20</td>
+        <td>Компьютерные технологии в проектировании среды (пр., числ.)</td>
+        <td>Ниязмаметова С.А.</td>
+        <td>№1</td>
+        <td>111</td>
+      </tr>
+      <tr>
+        <td>09:30–10:50</td>
+        <td>Основы Web-технологий (практика)</td>
+        <td>Анарбеков Т.Р.</td>
+        <td>№1</td>
+        <td>210</td>
+      </tr>
+      <tr>
+        <td>11:00–12:20</td>
+        <td>Компьютерные сети (практика)</td>
+        <td>Жумаева А.А.</td>
+        <td>№1</td>
+        <td>313</td>
+      </tr>
+      <tr>
+        <td>12:30–13:50</td>
+        <td>Кураторский час</td>
+        <td>Ниязбеков Т.К.</td>
+        <td>№1</td>
+        <td>204</td>
+      </tr>
+
+      <tr>
+        <td colspan="5" class="day">СРЕДА / ШАРШЕМБИ</td>
+      </tr>
+      <tr>
+        <td>09:30–10:50</td>
+        <td>Технические средства информатизации (практика)</td>
+        <td>Ниязбеков Т.К.</td>
+        <td>№1</td>
+        <td>313</td>
+      </tr>
+      <tr>
+        <td>11:00–12:20</td>
+        <td>Объектно-ориентированное программирование (практика)</td>
+        <td>Казыбекова А.К.</td>
+        <td>№1</td>
+        <td>132</td>
+      </tr>
+      <tr>
+        <td>12:30–13:50</td>
+        <td>Кураторский час</td>
+        <td>Ниязбеков Т.К.</td>
+        <td>№1</td>
+        <td>302</td>
+      </tr>
+
+      <tr>
+        <td colspan="5" class="day">ЧЕТВЕРГ / БЕЙШЕМБИ</td>
+      </tr>
+      <tr>
+        <td>08:00–09:20</td>
+        <td>Технология разработки программных продуктов (практика)</td>
+        <td>Бердыбаева К.С.</td>
+        <td>№1</td>
+        <td>321</td>
+      </tr>
+      <tr>
+        <td>09:30–10:50</td>
+        <td>Инженерная и компьютерная графика (практика)</td>
+        <td>Курсанали кызы А.</td>
+        <td>№1</td>
+        <td>111</td>
+      </tr>
+      <tr>
+        <td>11:00–12:20</td>
+        <td>Экология (практика, числ.)</td>
+        <td>Бактыяр кызы А.</td>
+        <td>№1</td>
+        <td>111</td>
+      </tr>
+
+      <tr>
+        <td colspan="5" class="day">ПЯТНИЦА / ЖУМА</td>
+      </tr>
+      <tr>
+        <td>08:00–09:20</td>
+        <td>Программное обеспечение компьютерных сетей (практика)</td>
+        <td>Дороева Ж.У.</td>
+        <td>№1</td>
+        <td>320</td>
+      </tr>
+      <tr>
+        <td>09:30–10:50</td>
+        <td>Психология (практика, числ.)</td>
+        <td>Тентиева Э.А.</td>
+        <td>№1</td>
+        <td>214А</td>
+      </tr>
+      <tr>
+        <td>11:00–12:20</td>
+        <td>Информационные технологии (практика)</td>
+        <td>Айбек кызы А.</td>
+        <td>№4</td>
+        <td>311</td>
+      </tr>
+    </table>
+  </body>
+</html>
